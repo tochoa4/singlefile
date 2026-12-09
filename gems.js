@@ -1,6 +1,6 @@
 // LAST GAME IS dungeons and degenerate gamble
 let files = [
-  "cl1huss",
+  "cl1",
 "cl100RoomsOfEnemies",
 "cl10bullets",
 "cl10minutestildawn",
